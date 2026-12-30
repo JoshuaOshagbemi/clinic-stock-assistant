@@ -1,3 +1,5 @@
 scikit-learn
 fastapi
 uvicorn
+google-genai
+python-dotenv

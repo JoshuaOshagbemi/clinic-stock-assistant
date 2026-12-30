@@ -1,0 +1,9 @@
+Reordering: If a medicine has fewer than 14 days of stock left, the pharmacy officer should review it and decide whether to reorder. The system never places an order by itself.
+
+Urgent shortage: If a medicine has fewer than 5 days of stock left, the pharmacy officer should inform the clinic manager the same day and check whether a nearby clinic can transfer stock.
+
+Missing records: If a daily usage record is blank or negative, do not guess the value. Ask the person who keeps the record to check it.
+
+Stock counting: Count the shelf stock every Friday and compare it with the records. Report any difference to the clinic manager.
+
+Expiry: Use the medicine with the earliest expiry date first. Remove expired medicine from the shelf and record it.
